@@ -1,48 +1,28 @@
-title: Ceramah & Workshop
-description: Jelajahi ceramah dan workshop yang telah saya berikan tentang desain UX, pengembangan front-end, dan membangun produk digital yang lebih baik.
-links:
-  - label: Undang saya untuk berbicara
-    size: md
-events:
-  - category: Conference
-    title: "Menjembatani Kesenjangan: Sistem Desain untuk Kolaborasi Desainer-Developer"
-    date: "2024-10-26"
-    location: "VueConf Indonesia, Jakarta"
-    url: "#"
-  - category: Conference
-    title: "Antarmuka Intuitif: Menerapkan Prinsip UX dalam Aplikasi Nuxt.js"
-    date: "2024-06-15"
-    location: "Nuxt Nation, Online"
-    url: "#"
-  - category: Conference
-    title: "Aksesibilitas Utama: Membangun Aplikasi Web Inklusif"
-    date: "2023-11-08"
-    location: "Meetup Web Performance Bandung"
-  - category: Live talk
-    title: "Menguasai Desain Komponen di Figma & Vue"
-    date: "2024-08-20"
-    location: "Meetup Desain & Dev Bandung"
-    url: "#"
-  - category: Live talk
-    title: "Dari Wireframe ke Web: Alur Kerja Front-End Praktis"
-    date: "2024-03-05"
-    location: "Workshop Internal @ Studio Kreatif"
-  - category: Live talk
-    title: "Kekuatan Riset Pengguna dalam Pengembangan Produk"
-    date: "2023-09-12"
-    location: "Kuliah Tamu Universitas, Bandung"
-  - category: Podcast
-    title: "Mendesain untuk Developer: Perspektif UX"
-    date: "2024-07-18"
-    location: "TechTalk Indonesia (Tamu)"
-    url: "#"
-  - category: Podcast
-    title: "Masa Depan Framework Front-End & Alat Desain"
-    date: "2024-01-30"
-    location: "Podcast Developer Indonesia (Tamu)"
-    url: "#"
-  - category: Podcast
-    title: "Membangun Karier di UX/UI & Pengembangan Web"
-    date: "2023-05-22"
-    location: "Podcast TechForward Indonesia"
-    url: "#"
+title: Teman-Teman Saya
+description: Kenali teman-teman developer hebat yang menginspirasi saya dalam perjalanan coding dan kreatif.
+friends:
+  - name: "davingm"
+    avatar: "https://avatars.githubusercontent.com/u/228851591?v=4"
+    bio: "Never say Never , @nuxt , @nlfts."
+    url: "https://davingm.com"
+    tech: "nuxt"
+  - name: "Marsha bara"
+    avatar: "https://avatars.githubusercontent.com/u/228843429?v=4"
+    bio: "My daily life it's usually @NLFTs @godotengine @laravel @blender."
+    url: "https://bara.nlfts.dev"
+    tech: "nuxt"
+  - name: "Nafis"
+    avatar: "https://avatars.githubusercontent.com/u/182593937?s=130&v=4"
+    bio: "I use this GitHub to record my development journey and projects. フロントエンド開発とUI/UXデザインに特に興味があります。 Always learning, always growing. @NLFTs @Next."
+    url: "https://tokita.nlfts.dev"
+    tech: "nextjs"
+  - name: "Nairha SaQina"
+    avatar: "https://avatars.githubusercontent.com/u/204519754?v=4"
+    bio: "我來過，我見過，我掌握了 @NLFTs @nuxt."
+    url: "https://nairha.top"
+    tech: "angular"
+  - name: "Radiedtya"
+    avatar: "https://avatars.githubusercontent.com/u/226198461?s=130&v=4"
+    bio: "Just a Rocky."
+    url: "https://ryn-delta.vercel.app/"
+    tech: "react"

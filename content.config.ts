@@ -109,13 +109,12 @@ export default defineContentConfig({
       type: 'page',
       source: 'speaking.yml',
       schema: z.object({
-        links: z.array(createButtonSchema()),
-        events: z.array(z.object({
-          category: z.enum(['Live talk', 'Podcast', 'Conference']),
-          title: z.string(),
-          date: z.date(),
-          location: z.string(),
-          url: z.string().optional()
+        friends: z.array(z.object({
+          name: z.string(),
+          avatar: z.string(),
+          bio: z.string(),
+          url: z.string(),
+          tech: z.enum(['nuxt', 'nextjs', 'laravel', 'angular', 'react', 'vuejs', 'php', 'tsnative'])
         }))
       })
     }),

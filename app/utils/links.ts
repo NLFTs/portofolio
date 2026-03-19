@@ -1,11 +1,11 @@
 import type { NavigationMenuItem } from '@nuxt/ui'
 
 export const navLinks: NavigationMenuItem[] = [{
-  label: 'Home',
+  label: 'Beranda',
   icon: 'i-lucide-home',
   to: '/'
 }, {
-  label: 'Projects',
+  label: 'Proyek',
   icon: 'i-lucide-folder',
   to: '/projects'
 }, {
@@ -13,11 +13,11 @@ export const navLinks: NavigationMenuItem[] = [{
   icon: 'i-lucide-file-text',
   to: '/blog'
 }, {
-  label: 'Speaking',
-  icon: 'i-lucide-mic',
+  label: 'Teman',
+  icon: 'i-lucide-users',
   to: '/speaking'
 }, {
-  label: 'About',
+  label: 'Tentang',
   icon: 'i-lucide-user',
   to: '/about'
 }]

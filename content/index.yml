@@ -1,7 +1,7 @@
 seo:
   title: "Kaka Viangi - Fotografer & Web Developer"
   description: "Selamat Datang! Saya Kaka Viangi, seorang Fotografer & Web Developer yang berbasis di Bandung. Saya berspesialisasi dalam menciptakan pengalaman digital yang berpusat pada pengguna yang indah dan fungsional."
-title: "Hey, Aku Destak"
+title: "Hey, Aku Destkaa"
 description: "Aku adalah seorang Fotografer & Web Developer yang berbasis di Bandung, Indonesia. Saya ahli dalam membangun website dan antarmuka siap pakai dengan cepat."
 hero:
   links:
@@ -35,49 +35,28 @@ about:
 experience:
   title: Pengalaman Kerja
   items:
-    - position: "Fotografer & Developer di"
-      date: "2023 - Sekarang"
+    - position: "Contibutor di"
+      date: "2026 - Sekarang"
       company:
-        name: Freelance
+        name: Nuxt.js
         logo: "i-simple-icons-nuxtdotjs"
-        url: "https://destak.dev"
+        url: "https://nuxt.com"
         color: "#00DC82"
-    - position: "Desainer Konten di"
-      date: "2022 - 2023"
+    - position: "Jurnalis di"
+      date: "2024 - 2025"
       company:
-        name: Studio Kreatif
+        name: "Fts Studio"
         logo: "i-simple-icons-raycast"
-        url: "#"
-        color: "#FF6363"
-    - position: "Web Developer di"
-      date: "2020 - 2021"
-      company:
-        name: Agensi Digital
-        logo: "i-simple-icons-linear"
         url: "#"
         color: "#5E6AD2"
 testimonials:
-  - quote: "Kaka Viangi benar-benar mengubah tampilan produk kami. Dia memiliki kemampuan langka untuk menyeimbangkan estetika yang indah dengan kesederhanaan fungsional. Redesain tidak hanya terlihat lebih baik, tetapi juga mengurangi tiket dukungan pelanggan kami sebesar 40% dan meningkatkan tingkat konversi di semua metrik utama."
+  - quote: "Lumayan , Gambar nya bagus  dan beberapa karya nya bermakna tanpa harus berlebihan."
     author:
-      name: 'Rina Sari'
-      description: 'Direktur Produk di Bloom Finance'
+      name: 'Davin Gahisan'
+      description: 'C founder NLFTs'
       avatar:
-        src: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=40&h=40&q=80'
-        srcset: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=80&h=80&q=80 2x'
-  - quote: "Bekerja sama dengan Kaka adalah keputusan terbaik yang kami buat untuk startup kami. Dia tidak hanya memberikan desain—dia menantang asumsi kami, melakukan riset pengguna yang menyeluruh, dan menciptakan pengalaman yang benar-benar sesuai dengan audiens kami. Pengetahuan teknisnya tentang pengembangan front-end membuat serah terima ke tim engineering kami berjalan mulus."
-    author:
-      name: 'Budi Santoso'
-      description: 'Co-founder Wavelength Music'
-      avatar:
-        src: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=40&h=40&q=80'
-        srcset: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=80&h=80&q=80 2x'
-  - quote: "Kaka menonjol dalam kemampuannya menerjemahkan data kompleks menjadi antarmuka yang intuitif. Karyanya pada EcoTrack tidak hanya memukau secara visual—ia secara fundamental mengubah cara pengguna kami berinteraksi dengan informasi lingkungan. Dia mendekati setiap masalah dengan kreativitas dan ketelitian analitis."
-    author:
-      name: 'Dr. Dewi Lestari'
-      description: 'Chief Innovation Officer di GreenTech Solutions'
-      avatar:
-        src: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=40&h=40&q=80'
-        srcset: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=80&h=80&q=80 2x'
+        src: 'https://avatars.githubusercontent.com/u/228851591?v=4'
+        srcset: 'https://avatars.githubusercontent.com/u/228851591?v=4 2x'
 blog:
   title: "Artikel Terbaru"
   description: "Beberapa pemikiran terbaru saya"
