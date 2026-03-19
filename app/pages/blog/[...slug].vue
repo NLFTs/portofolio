@@ -43,7 +43,7 @@ useSeoMeta({
 const articleLink = computed(() => `${window?.location}`)
 
 const formatDate = (dateString: string) => {
-  return new Date(dateString).toLocaleDateString('en-US', {
+  return new Date(dateString).toLocaleDateString('id-ID', {
     year: 'numeric',
     month: 'short',
     day: 'numeric'
@@ -71,7 +71,7 @@ const formatDate = (dateString: string) => {
               -
             </span>
             <span v-if="page.minRead">
-              {{ page.minRead }} MIN READ
+              {{ page.minRead }} MENIT BACA
             </span>
           </div>
           <NuxtImg
@@ -106,7 +106,7 @@ const formatDate = (dateString: string) => {
               size="sm"
               variant="link"
               color="neutral"
-              label="Copy link"
+              label="Salin tautan"
               @click="copyToClipboard(articleLink, 'Article link copied to clipboard')"
             />
           </div>

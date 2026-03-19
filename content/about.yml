@@ -1,27 +1,27 @@
-title: About Me
-description: Learn more about my journey as a Boston-based UX/UI Designer & Front-End Developer, my design philosophy, and my passion for crafting intuitive digital experiences.
+title: Tentang Saya
+description: Pelajari lebih lanjut tentang perjalanan saya sebagai Fotografer & Web Developer yang berbasis di Bandung, filosofi desain saya, dan hasrat saya untuk menciptakan pengalaman digital yang intuitif.
 content: |
-  Hi, I'm **Emma Thompson**, a UX/UI Designer and Front-End Developer based right here in Boston. For the past six years, I've been immersed in the world of digital product creation, focusing on building experiences that are not just functional, but genuinely intuitive and engaging for users.
+  Hai, saya **Kaka Viangi**, seorang Fotografer dan Web Developer yang berbasis di Bandung, Indonesia. Selama beberapa tahun terakhir, saya telah mendalami dunia pembuatan produk digital, fokus pada membangun pengalaman yang tidak hanya fungsional, tetapi benar-benar intuitif dan menarik bagi pengguna.
 
-  My path started at **Boston University**, where I earned a degree in Interactive Design. It was there I discovered my dual passion for the visual language of design and the logical puzzle of code. Since then, I've honed my skills in both areas, believing that the best digital products are born from a deep understanding of both aesthetics and implementation.
+  Perjalanan saya dimulai dari ketertarikan terhadap fotografi dan teknologi. Di situlah saya menemukan hasrat ganda saya terhadap bahasa visual desain dan teka-teki logis dari kode. Sejak itu, saya mengasah keterampilan di kedua bidang tersebut, percaya bahwa produk digital terbaik lahir dari pemahaman mendalam tentang estetika dan implementasi.
 
-  ### My Design Philosophy
+  ### Filosofi Desain Saya
 
-  My design philosophy is rooted in **empathy** and **problem-solving**. I believe great design starts with understanding the 'why' – the user's needs, motivations, and pain points. I use research, iterative prototyping (often with tools like Figma), and user testing to ensure the solutions I build are truly effective.
+  Filosofi desain saya berakar pada **empati** dan **pemecahan masalah**. Saya percaya desain yang hebat dimulai dengan memahami 'mengapa' — kebutuhan pengguna, motivasi, dan titik masalah mereka. Saya menggunakan riset, prototyping iteratif (sering menggunakan Figma), dan pengujian pengguna untuk memastikan solusi yang saya bangun benar-benar efektif.
 
-  I strive to create interfaces that feel effortless, where functionality and beauty work hand-in-hand. Whether I'm crafting pixel-perfect UIs or writing clean Vue.js/Nuxt.js code, my focus is always on creating value for the end-user.
+  Saya berusaha menciptakan antarmuka yang terasa mudah, di mana fungsionalitas dan keindahan bekerja berdampingan. Baik saat membuat UI pixel-perfect maupun menulis kode Vue.js/Nuxt.js yang bersih, fokus saya selalu pada menciptakan nilai bagi pengguna akhir.
 
-  ### What Drives Me
+  ### Apa yang Mendorong Saya
 
-  What keeps me excited about this work is the constant learning and the challenge of translating complex ideas into simple, elegant solutions. There's nothing more rewarding than seeing a design come to life and knowing it's making someone's digital interaction easier or more enjoyable.
+  Yang membuat saya tetap bersemangat tentang pekerjaan ini adalah pembelajaran yang konstan dan tantangan menerjemahkan ide-ide kompleks menjadi solusi yang sederhana dan elegan. Tidak ada yang lebih memuaskan daripada melihat sebuah desain menjadi nyata dan mengetahui bahwa itu membuat interaksi digital seseorang menjadi lebih mudah atau lebih menyenangkan.
 
-  ### Beyond the Screen
+  ### Di Luar Layar
 
-  When I'm not designing or coding, you might find me exploring Boston's latest coffee shops, hiking nearby trails, or occasionally contributing to open-source projects.
+  Ketika tidak sedang mendesain atau coding, Anda mungkin menemukan saya berkeliling Bandung mencari kafe baru, memotret pemandangan, atau sesekali berkontribusi pada proyek open-source.
 
-  Thanks for stopping by. Feel free to browse my [projects](/projects) or [get in touch](/#contact) if you'd like to collaborate!
+  Terima kasih telah berkunjung. Silakan lihat [proyek saya](/projects) atau [hubungi saya](/#contact) jika Anda ingin berkolaborasi!
 images:
   - src: https://images.unsplash.com/photo-1744877478622-a78c7a3336f6?q=80&w=1587&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
-    alt: My coffee workspace
+    alt: Ruang kerja kopi saya
   - src: https://images.unsplash.com/photo-1744429523595-2c06b8611242?q=80&w=1587&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
-    alt: My trip to Tokyo
+    alt: Perjalanan saya

@@ -1,48 +1,48 @@
-title: Talks & Workshops
-description: Explore talks and workshops I've given on UX design, front-end development, and building better digital products.
+title: Ceramah & Workshop
+description: Jelajahi ceramah dan workshop yang telah saya berikan tentang desain UX, pengembangan front-end, dan membangun produk digital yang lebih baik.
 links:
-  - label: Invite me to speak
+  - label: Undang saya untuk berbicara
     size: md
 events:
   - category: Conference
-    title: "Bridging the Gap: Design Systems for Designer-Developer Collaboration"
+    title: "Menjembatani Kesenjangan: Sistem Desain untuk Kolaborasi Desainer-Developer"
     date: "2024-10-26"
-    location: "VueConf US, Miami, FL"
+    location: "VueConf Indonesia, Jakarta"
     url: "#"
   - category: Conference
-    title: "Intuitive Interfaces: Applying UX Principles in Nuxt.js Applications"
+    title: "Antarmuka Intuitif: Menerapkan Prinsip UX dalam Aplikasi Nuxt.js"
     date: "2024-06-15"
     location: "Nuxt Nation, Online"
     url: "#"
   - category: Conference
-    title: "Accessibility First: Building Inclusive Web Apps"
+    title: "Aksesibilitas Utama: Membangun Aplikasi Web Inklusif"
     date: "2023-11-08"
-    location: "Boston Web Performance Meetup, Boston, MA"
+    location: "Meetup Web Performance Bandung"
   - category: Live talk
-    title: "Mastering Component Design in Figma & Vue"
+    title: "Menguasai Desain Komponen di Figma & Vue"
     date: "2024-08-20"
-    location: "Design & Dev Boston Meetup, Boston, MA"
+    location: "Meetup Desain & Dev Bandung"
     url: "#"
   - category: Live talk
-    title: "From Wireframe to Web: A Practical Front-End Workflow"
+    title: "Dari Wireframe ke Web: Alur Kerja Front-End Praktis"
     date: "2024-03-05"
-    location: "Internal Workshop @ PreviousCompany Inc."
+    location: "Workshop Internal @ Studio Kreatif"
   - category: Live talk
-    title: "The Power of User Research in Product Development"
+    title: "Kekuatan Riset Pengguna dalam Pengembangan Produk"
     date: "2023-09-12"
-    location: "Boston University Guest Lecture, Boston, MA"
+    location: "Kuliah Tamu Universitas, Bandung"
   - category: Podcast
-    title: "Designing for Developers: A UX Perspective"
+    title: "Mendesain untuk Developer: Perspektif UX"
     date: "2024-07-18"
-    location: "Syntax.fm (Guest)"
+    location: "TechTalk Indonesia (Tamu)"
     url: "#"
   - category: Podcast
-    title: "The Future of Front-End Frameworks & Design Tooling"
+    title: "Masa Depan Framework Front-End & Alat Desain"
     date: "2024-01-30"
-    location: "Design Details Podcast (Guest)"
+    location: "Podcast Developer Indonesia (Tamu)"
     url: "#"
   - category: Podcast
-    title: "Building a Career in UX/UI & Development"
+    title: "Membangun Karier di UX/UI & Pengembangan Web"
     date: "2023-05-22"
-    location: "TechForward Boston Podcast"
+    location: "Podcast TechForward Indonesia"
     url: "#"

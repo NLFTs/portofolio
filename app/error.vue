@@ -10,13 +10,13 @@ defineProps({
 
 useHead({
   htmlAttrs: {
-    lang: 'en'
+    lang: 'id'
   }
 })
 
 useSeoMeta({
-  title: 'Page not found',
-  description: 'We are sorry but this page could not be found.'
+  title: 'Halaman tidak ditemukan',
+  description: 'Maaf, halaman yang Anda cari tidak dapat ditemukan.'
 })
 
 const [{ data: navigation }, { data: files }] = await Promise.all([

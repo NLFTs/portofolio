@@ -41,7 +41,7 @@ const groupedEvents = computed((): Record<Event['category'], Event[]> => {
 })
 
 function formatDate(dateString: string): string {
-  return new Date(dateString).toLocaleDateString('en-US', { year: 'numeric', month: 'long' })
+  return new Date(dateString).toLocaleDateString('id-ID', { year: 'numeric', month: 'long' })
 }
 </script>
 
@@ -109,7 +109,7 @@ function formatDate(dateString: string): string {
             <UButton
               v-if="event.url"
               target="_blank"
-              :label="event.category === 'Podcast' ? 'Listen' : 'Watch'"
+              :label="event.category === 'Podcast' ? 'Dengarkan' : 'Tonton'"
               variant="link"
               class="p-0 pt-2 gap-0"
             >
