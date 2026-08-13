@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: NLFTs Documentation
+    url: https://developer.nlfts.dev/product/portofolio-nuxt
+    about: Read our documentation before opening an issue.

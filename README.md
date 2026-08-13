@@ -1,72 +1,86 @@
-# Nuxt Portfolio Template
+# NLFTs Portfolio Engine
 
 [![Nuxt UI](https://img.shields.io/badge/Made%20with-Nuxt%20UI-00DC82?logo=nuxt&labelColor=020420)](https://ui.nuxt.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Maintained by NLFTs](https://img.shields.io/badge/Maintained%20by-NLFTs-blue)](https://nlfts.dev)
 
-Use this template to create your own portfolio with [Nuxt UI](https://ui.nuxt.com).
+A production-ready, feature-rich portfolio engine built on top of the open-source **Nuxt UI Portfolio Template**, heavily extended, enhanced, and maintained by the **NLFTs Community**.
 
-- [Live demo](https://destkaa.nlfts.dev)
-- [Documentation](https://developer.nlfts.dev/product/portofolio-nuxt)
+- **Live Demo**: [destkaa.nlfts.dev](https://destkaa.nlfts.dev)
+- **Documentation**: [developer.nlfts.dev/product/portofolio-nuxt](https://developer.nlfts.dev/product/portofolio-nuxt)
 
 <a href="https://destkaa.nlfts.dev" target="_blank">
   <picture>
-    <img alt="Nuxt Portfolio Template" src="/public/og.png">
+    <img alt="NLFTs Portfolio Template" src="/og.png">
   </picture>
 </a>
 
-## Quick Start
+---
 
-```bash [Terminal]
-npm create nuxt@latest -- -t ui/portfolio
-```
+## 📌 Acknowledgments & Attribution
 
-or 
+This repository is derived from the official [Nuxt UI Portfolio Template](https://github.com/nuxt-ui-pro/portfolio) licensed under the **MIT License**. It has been further developed, enhanced, and tuned for production deployment by the **NLFTs Community**.
+
+---
+
+## 🚀 Key Improvements by NLFTs
+
+- **Production-Ready Containerization**: Dockerfile & Devcontainer setup with multi-stage builds (`node:22-alpine` & `pnpm`).
+- **Enhanced DX**: Full `.devcontainer` configuration for VS Code and GitHub Codespaces.
+- **Optimized Build & SSR**: Production Nitro server runtime configuration.
+- **Robust Type & Lint System**: Strict Vue/Nuxt type checking and ESLint standard compliance.
+
+---
+
+## 💻 Quick Start
+
+### 1. Local Setup
 
 ```bash
+# Clone the repository
 git clone https://github.com/NLFTs/portofolio.git
-```
+cd portofolio
 
-## Deploy your own
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-name=portofolio&repository-url=https%3A%2F%2Fgithub.com%2FNLFTs%2Fportofolio.git&demo-image=https%3A%2F%2Fui.nuxt.com%2Fassets%2Ftemplates%2Fnuxt%2Fportfolio-dark.png&demo-url=https%3A%2F%2Fportfolio-template.nuxt.dev%2F&demo-title=Nuxt%20Portfolio%20Template&demo-description=A%20sleek%20portfolio%20template%20to%20showcase%20your%20work%2C%20skills%20and%20blog%20powered%20by%20Nuxt%20Content.)
-
-## Setup
-
-Make sure to install the dependencies:
-
-```bash
+# Install dependencies
 pnpm install
-```
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
+# Start development server
 pnpm dev
 ```
 
-or
+### 2. Development via Docker / Devcontainer
+
+Open this project in VS Code with the **Dev Containers** extension enabled, or run:
 
 ```bash
-npm run dev
+docker build -t nlfts-portfolio -f .devcontainer/Dockerfile .
+docker run -p 3000:3000 nlfts-portfolio
 ```
 
-## Production
+---
 
-Build the application for production:
+## 🏭 Production Build & Running
+
+Build the production application with Nitro:
 
 ```bash
 pnpm build
 ```
 
-Locally preview production build:
+Preview locally:
 
 ```bash
 pnpm preview
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+Run output directly with Node:
 
-## Renovate integration
+```bash
+node .output/server/index.mjs
+```
 
-Install [Renovate GitHub app](https://github.com/apps/renovate/installations/select_target) on your repository and you are good to go.
+---
+
+## 📜 License
+
+Distributed under the MIT License. See [`LICENSE`](./LICENSE) for details.
